@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>My Daily Tasks</title>
+       <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <header>
+        <h1>My Daily Tasks</h1>
+        <p>Organize and track your daily priorities.</p>
+        </header>
+        <main>
+         <section class="task-form-section">
+         <form class="task-form">
+         <input type="text" placeholder="Enter the task.." required />
+         <input type="date" required/>
+         <select>
+         <option value="low">Low</option>
+         <option value="mediun">Medium</option>
+         <option value="high">High</option>
+         </select>
+         <button type="submit">Add Tasks</button>
+         </form>
+         </section >
+
+         <section class="filter-reaction">
+         <button class="active">All</button>
+         <button>Active</button>
+         <button>Completed</button> 
+         </section>
+            
+         <section class="task-list-section">
+         <ul class="task-list">
+          <li class="task-item">
+          <input type="checkbox" />
+          <span class="task-title">Complete DigiSkills HTML layout</span>
+          <span class="badge high">High</span>
+          <span class="due-date">2026-12-29</span>
+          <div class="actions"><button>Edit</button><button>Delete</button></div>
+            </li>
+            <li class="task-item completed">
+            <input type="checkbox" checked />
+          <span class="task-title">Review CSS Flexbox notes</span>
+          <span class="badge low">Low</span>
+          <span class="due-date">2026-12-22</span>
+          <div class="actions"><button>Edit</button><button>Delete</button></div>
+            </li>
+          <li class="task-item">
+         <input type="checkbox"  />
+          <span class="task-title">Practice responsive media queries</span>
+          <span class="badge medium">Medium</span>
+          <span class="due-date">2026-12-28</span>
+          <div class="actions"><button>Edit</button><button>Delete</button></div>
+          </li>
+           <li class="task-item">
+             <input type="checkbox" />
+          <span class="task-title">Initialize local Git repository</span>
+          <span class="badge medium">Medium</span>
+          <span class="due-date">2026-12-30</span>
+          <div class="actions"><button>Edit</button><button>Delete</button></div>
+          </li>
+            <li class="task-item completed">
+             <input type="checkbox" checked />
+          <span class="task-title">Create GitHub account and repo</span>
+          <span class="badge low">Low</span>
+          <span class="due-date">2026-12-27</span>
+          <div class="actions"><button>Edit</button><button>Delete</button></div>
+          </li>
+                </ul>
+            </section>
+        </main>
+
+        <footer>
+    <p>&copy 2026 My Daily Tasks</p>
+  </footer>
+  
+    </body>
+</html>
