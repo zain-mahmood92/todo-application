@@ -114,3 +114,25 @@ button:hover {
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
 }
 
+/* Mobile: up to 600px */
+@media (max-width: 600px) {
+  header h1 { font-size: 1.5rem; }
+  .task-form { flex-direction: column; }
+  .filter-section { flex-wrap: wrap; }
+  .filter-section button { flex: 1; }
+  .task-item { flex-wrap: wrap; }
+  .task-title { flex-basis: 70%; }
+}
+
+/* Tablet: 601px to 1024px */
+@media (min-width: 601px) and (max-width: 1024px) {
+  header, footer, main { max-width: 95%; }
+  .task-form { flex-wrap: wrap; }
+  .task-form input[type="text"] { flex-basis: 100%; }
+  .task-item { flex-wrap: wrap; }
+}
+
+/* Desktop: 1025px and above */
+@media (min-width: 1025px) {
+  header, footer, main { max-width: 900px; }
+}
